@@ -1,0 +1,46 @@
+# Marathon GRUB theme by @woysful
+# Adaptive 16:9 and 16:10 layout
+
+title-text: ""
+desktop-image: "background.jpg"
+desktop-image-scale-method: "padding"
+desktop-color: "#080B12"
+
+terminal-left: "20%"
+terminal-top: "10%"
+terminal-width: "60%"
+terminal-height: "80%"
+terminal-font: "KH Interference Regular 16"
+terminal-box: "select_*.png"
+
++ boot_menu {
+  left = 38%
+  top = 30%
+  width = 24%
+  height = 36%
+
+  item_font = "KH Interference Regular 16"
+  item_color = "#C3C2C1"
+  selected_item_color = "#FFFFFF"
+
+  icon_width = 24
+  icon_height = 24
+  item_icon_space = 8
+  item_height = 38
+  item_padding = 6
+  item_spacing = 8
+  selected_item_pixmap_style = "select_*.png"
+}
+
++ progress_bar {
+  id = "__timeout__"
+  left = 38%
+  top = 70%
+  width = 24%
+  height = 4%
+
+  font = "KH Interference Regular 16"
+  text_color = "#C3C2C1"
+  highlight_style = "select_*.png"
+  text = "Starting in %d seconds"
+}

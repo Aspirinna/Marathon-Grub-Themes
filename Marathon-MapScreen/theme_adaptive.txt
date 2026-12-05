@@ -1,0 +1,49 @@
+# Marathon GRUB theme by @woysful
+# Adaptive 16:9 and 16:10 layout
+
+title-text: ""
+desktop-image: "background.jpg"
+desktop-image-scale-method: "padding"
+desktop-color: "#080B12"
+
+terminal-left: "20%"
+terminal-top: "10%"
+terminal-width: "60%"
+terminal-height: "80%"
+terminal-font: "KH Interference Regular 24"
+terminal-box: "terminal_*.png"
+
++ boot_menu {
+  left = 4%
+  top = 35%
+  width = 25%
+  height = 42%
+
+  item_font = "PP Fraktion Mono Bold 24"
+  item_color = "#FFFFFF"
+  selected_item_color = "#000000"
+
+  icon_width = 1
+  icon_height = 1
+  item_icon_space = 0
+  item_height = 46
+  item_padding = 8
+  item_spacing = 8
+  item_pixmap_style = "mi_*.png"
+  selected_item_pixmap_style = "selected_*.png"
+}
+
++ progress_bar {
+  id = "__timeout__"
+  left = 36%
+  top = 81%
+  width = 28%
+  height = 4%
+
+  font = "Marathon Shapiro Regular 24"
+  text_color = "#000000"
+  bar_style = "pb_bg_*.png"
+  highlight_style = "pb_*.png"
+  highlight_overlay = "true"
+  text = "STARTING IN %d..."
+}

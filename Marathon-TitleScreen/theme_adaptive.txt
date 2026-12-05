@@ -1,0 +1,49 @@
+# Marathon GRUB theme by @woysful
+# Adaptive 16:9 and 16:10 layout
+
+title-text: ""
+desktop-image: "background.jpg"
+desktop-image-scale-method: "padding"
+desktop-color: "#080B12"
+
+terminal-left: "20%"
+terminal-top: "10%"
+terminal-width: "60%"
+terminal-height: "80%"
+terminal-font: "KH Interference Regular 24"
+terminal-box: "terminal_*.png"
+
++ boot_menu {
+  left = 4%
+  top = 36%
+  width = 32%
+  height = 34%
+
+  item_font = "KH Interference Regular 24"
+  item_color = "#FFFFFF"
+  selected_item_color = "#FFFFFF"
+
+  icon_width = 34
+  icon_height = 34
+  item_icon_space = 10
+  item_height = 50
+  item_padding = 8
+  item_spacing = 8
+  item_pixmap_style = "mi_*.png"
+  selected_item_pixmap_style = "mi_s_*.png"
+}
+
++ progress_bar {
+  id = "__timeout__"
+  left = 4%
+  top = 73%
+  width = 29%
+  height = 4%
+
+  font = "Marathon Shapiro Regular 24"
+  text_color = "#FFFFFF"
+  fg_color = "#0C05C7"
+  bg_color = "#141415"
+  highlight_overlay = "true"
+  text = "%d"
+}
